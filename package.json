@@ -1,0 +1,10 @@
+{
+  "name": "micro-insurance-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MVP platform for micro-insurance underwriting and pricing",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
